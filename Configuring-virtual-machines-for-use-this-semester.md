@@ -16,7 +16,10 @@
  + This gave me an error because my laptop is an M1 MacBook.
  + I was able to set one up through the terminal however.
  + I first installed brew so that I could install Multipass.
+
  + After I had the software I followed the prompts to get into the shell of my VM.
  + There was no GUI however.
 
- + I have not yet had a chance to try this now that I have access to my lab computer.
+ + I had a chance to create a Linux VM on the lab computer and I was able to do it.
+ + I downloaded the Linux file and launched VMware
+ + I created a new VM using Linux and it worked.
