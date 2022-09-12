@@ -1,8 +1,8 @@
 # Lab - The Processor
-- I started the VM that I had set up before and copy and pasted the link to download the program file. 
-When I downloaded the file it was a .zip file so I extracted it to another location. I then opened it and renamed the .pkg file to a .exe file. This allowed me to open it which I was able to do without a problem. My computer never asked me for permission to make changes it let me open it and install it by default.
+- I started the VM that I had set up before and copied and pasted the link to download the program file. 
+When I downloaded the file it was a .zip file so I extracted it to another location. I then opened it and renamed the .pkg file to a .exe file. This allowed me to open it which I was able to do without a problem. My computer never asked me for permission to make changes. It let me open it and install it by default.
  - At first the program looked like it would be very confusing to use but it ended up being a lot more simple than I thought it would be.
  - I created a new program and called it sys104lab. Then added a new instruction to move data to a register. I moved another number to a different register and was able to add them together and put the result in the R01.
- - To compare two values there are different flags that can be checked and when I compared my two numbers, that were the same, the Z flag was checked. Changing the first number being compared to be a smaller number than the second made it so there were no flags checked when comparing.
+ - To compare two values there are different flags that can be checked and when I compared my two numbers that were the same, the Z flag was checked. Changing the first number being compared to be a smaller number than the second made it so there were no flags checked when comparing.
  - My best guess for why processors can create such complex programs is that processors now have the capacity to execute such a large number of processes every second that they can create complex programs. The programs look very complex but they all use the same operations to work. A CPU can do all of those operations like adding and comparing.
- - I was able to do the extra credit in four lines the first and second moved a value to R01 and R00, the third added them together and put that value in R01, and the fourth moved the value in R01 to R02.
+ - I was able to do the extra credit in four lines: the first and second moved a value to R01 and R00, the third added them together and put that value in R01, and the fourth moved the value in R01 to R02.
