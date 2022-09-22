@@ -1,4 +1,4 @@
-# Volatility lab journal
+#Volatility lab journal
 
 This lab was about accessing the data that is stored in computer RAM. The first step I took was to download the vol software for the link. There was a warning when I tried to download it, but there is a selection to download anyway. 
 
