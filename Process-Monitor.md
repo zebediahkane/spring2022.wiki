@@ -1,0 +1,7 @@
+# Lab Journal - Process Monitor
+
+I downloaded the program from the link and opened it. I was unable to find the alarm clock program so I instead opened the calculator application. When I opened the program I could see the program itself open as well as the program open in the resource monitor. I double clicked the program in the monitor to show more information about it. 
+In the threads tab I was able to see all of the threads that were associated with the calculator. I was also able to look closer at the individual threads and see information about them.
+I also opened up Google because the computers did not have Edge downloaded on them. When I opened Google I could see a new process appear at the bottom of the processes list. By looking at the amount of private bytes I could tell what tabs were using more processing power than others. When I opened up a website that had 3d graphics it made the processing power very quickly go up. The normal sites like canvas or email only used 100K to 200K private bytes whereas the site with 3d graphics used over 900K private bytes. 
+I was also able to see more information about the site with 3d graphics when I opened up the properties of and looked at the GPU graph. I could see that the website was using a lot of system GPU memory as well as committed GPU memory. 
+When I killed Google from the application it instantly made Google close everything. When I reopened Google it prompted me to restore tabs because Google was not closed correctly, it was killed. 
