@@ -2,7 +2,7 @@
 
 I opened the VM through viewportal and downloaded the sysinternals server programs. This has many different programs for server administration.
 
-	There were a few different tools that I used in the lab, the first of which was Psinfo. This tool shows the general information about the system like the CPU, uptime, and owner. This would be helpful in the context of a server administrator because it would allow someone to quickly see general information about all computers.
+There were a few different tools that I used in the lab, the first of which was Psinfo. This tool shows the general information about the system like the CPU, uptime, and owner. This would be helpful in the context of a server administrator because it would allow someone to quickly see general information about all computers.
 
 A common theme with many of the programs was that a /? could be typed after the program name to bring up a help menu.
 
